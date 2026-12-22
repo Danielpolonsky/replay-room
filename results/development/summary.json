@@ -1,0 +1,500 @@
+{
+  "config": {
+    "seed": 98765,
+    "sessions_per_day": 1800,
+    "days": 174,
+    "history_days": 14,
+    "source_rows": {
+      "users": 141568,
+      "experiments": 141568,
+      "sessions": 313335,
+      "impressions": 2099949,
+      "purchases": 32128,
+      "ledger": 32128,
+      "refunds": 1714
+    },
+    "database_bytes": 80228352,
+    "python": "3.13.2",
+    "sqlite": "3.45.3",
+    "platform": "Windows",
+    "setup_seconds": 12.3992,
+    "wall_seconds": 50.7835,
+    "cpu_seconds": 44.9688
+  },
+  "overall": {
+    "runs": 160,
+    "incidents": 120,
+    "controls": 40,
+    "labels": 208,
+    "tp": 120,
+    "fp": 0,
+    "fn": 0,
+    "tn": 40,
+    "accuracy": 1.0,
+    "detection_rate": 1.0,
+    "fpr": 0.0,
+    "precision": 1.0,
+    "replays": 360,
+    "models_rebuilt": 1443,
+    "baseline": {
+      "top1": 0.816667,
+      "any_at_3": 1.0,
+      "all_at_3": 0.816667,
+      "recall_at_3": 0.926389,
+      "mrr": 0.908333,
+      "hits": 185,
+      "micro_recall_at_3": 0.889423,
+      "complete_cases": 98,
+      "supported_labels": 302,
+      "supported_precision": 0.612583,
+      "exact_cases": 28,
+      "exact_set_rate": 0.233333
+    },
+    "enhanced": {
+      "top1": 1.0,
+      "any_at_3": 1.0,
+      "all_at_3": 0.941667,
+      "recall_at_3": 0.975,
+      "mrr": 1.0,
+      "hits": 201,
+      "micro_recall_at_3": 0.966346,
+      "complete_cases": 113,
+      "supported_labels": 226,
+      "supported_precision": 0.889381,
+      "exact_cases": 93,
+      "exact_set_rate": 0.775
+    },
+    "prepare_ms": {
+      "total": 18520.08,
+      "median": 112.9652,
+      "p95": 146.9552
+    },
+    "detect_ms": {
+      "total": 487.191,
+      "median": 2.612,
+      "p95": 5.2639
+    },
+    "baseline_ms": {
+      "total": 41.193,
+      "median": 0.2926,
+      "p95": 0.4931
+    },
+    "enhanced_ms": {
+      "total": 18995.929,
+      "median": 144.9277,
+      "p95": 197.4394
+    },
+    "diagnosis_ms": {
+      "total": 19483.121,
+      "median": 148.3524,
+      "p95": 200.1286
+    },
+    "wall_ms": {
+      "total": 38044.393,
+      "median": 256.6378,
+      "p95": 334.912
+    },
+    "cpu_ms": {
+      "total": 34078.125,
+      "median": 234.375,
+      "p95": 312.5
+    }
+  },
+  "strata": {
+    "clean": {
+      "runs": 40,
+      "incidents": 0,
+      "controls": 40,
+      "labels": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 40,
+      "accuracy": 1.0,
+      "detection_rate": null,
+      "fpr": 0.0,
+      "precision": null,
+      "replays": 0,
+      "models_rebuilt": 0,
+      "baseline": {
+        "top1": null,
+        "any_at_3": null,
+        "all_at_3": null,
+        "recall_at_3": null,
+        "mrr": null,
+        "hits": 0,
+        "micro_recall_at_3": null,
+        "complete_cases": 0,
+        "supported_labels": 0,
+        "supported_precision": null,
+        "exact_cases": 0,
+        "exact_set_rate": null
+      },
+      "enhanced": {
+        "top1": null,
+        "any_at_3": null,
+        "all_at_3": null,
+        "recall_at_3": null,
+        "mrr": null,
+        "hits": 0,
+        "micro_recall_at_3": null,
+        "complete_cases": 0,
+        "supported_labels": 0,
+        "supported_precision": null,
+        "exact_cases": 0,
+        "exact_set_rate": null
+      },
+      "prepare_ms": {
+        "total": 4614.307,
+        "median": 113.7285,
+        "p95": 138.0155
+      },
+      "detect_ms": {
+        "total": 128.552,
+        "median": 2.6182,
+        "p95": 5.8401
+      },
+      "baseline_ms": {
+        "total": 0.282,
+        "median": 0.0062,
+        "p95": 0.0118
+      },
+      "enhanced_ms": {
+        "total": 0.035,
+        "median": 0.0008,
+        "p95": 0.0018
+      },
+      "diagnosis_ms": {
+        "total": 128.588,
+        "median": 2.619,
+        "p95": 5.8419
+      },
+      "wall_ms": {
+        "total": 4743.176,
+        "median": 116.74,
+        "p95": 142.4302
+      },
+      "cpu_ms": {
+        "total": 4171.875,
+        "median": 109.375,
+        "p95": 125.0
+      }
+    },
+    "single": {
+      "runs": 56,
+      "incidents": 56,
+      "controls": 0,
+      "labels": 56,
+      "tp": 56,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "accuracy": 1.0,
+      "detection_rate": 1.0,
+      "fpr": null,
+      "precision": 1.0,
+      "replays": 168,
+      "models_rebuilt": 675,
+      "baseline": {
+        "top1": 0.803571,
+        "any_at_3": 1.0,
+        "all_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "mrr": 0.901786,
+        "hits": 56,
+        "micro_recall_at_3": 1.0,
+        "complete_cases": 56,
+        "supported_labels": 124,
+        "supported_precision": 0.451613,
+        "exact_cases": 12,
+        "exact_set_rate": 0.214286
+      },
+      "enhanced": {
+        "top1": 1.0,
+        "any_at_3": 1.0,
+        "all_at_3": 1.0,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "hits": 56,
+        "micro_recall_at_3": 1.0,
+        "complete_cases": 56,
+        "supported_labels": 68,
+        "supported_precision": 0.823529,
+        "exact_cases": 47,
+        "exact_set_rate": 0.839286
+      },
+      "prepare_ms": {
+        "total": 6612.137,
+        "median": 113.4327,
+        "p95": 157.5433
+      },
+      "detect_ms": {
+        "total": 162.421,
+        "median": 2.5971,
+        "p95": 4.5489
+      },
+      "baseline_ms": {
+        "total": 18.861,
+        "median": 0.2993,
+        "p95": 0.4859
+      },
+      "enhanced_ms": {
+        "total": 8941.033,
+        "median": 152.8685,
+        "p95": 208.8831
+      },
+      "diagnosis_ms": {
+        "total": 9103.454,
+        "median": 155.871,
+        "p95": 211.1358
+      },
+      "wall_ms": {
+        "total": 15734.452,
+        "median": 275.6806,
+        "p95": 343.8721
+      },
+      "cpu_ms": {
+        "total": 14171.875,
+        "median": 250.0,
+        "p95": 312.5
+      }
+    },
+    "pair": {
+      "runs": 40,
+      "incidents": 40,
+      "controls": 0,
+      "labels": 80,
+      "tp": 40,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "accuracy": 1.0,
+      "detection_rate": 1.0,
+      "fpr": null,
+      "precision": 1.0,
+      "replays": 120,
+      "models_rebuilt": 480,
+      "baseline": {
+        "top1": 0.8,
+        "any_at_3": 1.0,
+        "all_at_3": 0.825,
+        "recall_at_3": 0.9125,
+        "mrr": 0.9,
+        "hits": 73,
+        "micro_recall_at_3": 0.9125,
+        "complete_cases": 33,
+        "supported_labels": 107,
+        "supported_precision": 0.682243,
+        "exact_cases": 7,
+        "exact_set_rate": 0.175
+      },
+      "enhanced": {
+        "top1": 1.0,
+        "any_at_3": 1.0,
+        "all_at_3": 0.9,
+        "recall_at_3": 0.95,
+        "mrr": 1.0,
+        "hits": 76,
+        "micro_recall_at_3": 0.95,
+        "complete_cases": 36,
+        "supported_labels": 88,
+        "supported_precision": 0.863636,
+        "exact_cases": 25,
+        "exact_set_rate": 0.625
+      },
+      "prepare_ms": {
+        "total": 4473.72,
+        "median": 108.1228,
+        "p95": 139.0736
+      },
+      "detect_ms": {
+        "total": 111.515,
+        "median": 2.4426,
+        "p95": 3.8683
+      },
+      "baseline_ms": {
+        "total": 12.456,
+        "median": 0.2979,
+        "p95": 0.4027
+      },
+      "enhanced_ms": {
+        "total": 6127.501,
+        "median": 147.9894,
+        "p95": 191.5311
+      },
+      "diagnosis_ms": {
+        "total": 6239.016,
+        "median": 150.6943,
+        "p95": 193.7617
+      },
+      "wall_ms": {
+        "total": 10725.193,
+        "median": 258.262,
+        "p95": 320.0962
+      },
+      "cpu_ms": {
+        "total": 9625.0,
+        "median": 234.375,
+        "p95": 281.25
+      }
+    },
+    "triple": {
+      "runs": 24,
+      "incidents": 24,
+      "controls": 0,
+      "labels": 72,
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "accuracy": 1.0,
+      "detection_rate": 1.0,
+      "fpr": null,
+      "precision": 1.0,
+      "replays": 72,
+      "models_rebuilt": 288,
+      "baseline": {
+        "top1": 0.875,
+        "any_at_3": 1.0,
+        "all_at_3": 0.375,
+        "recall_at_3": 0.777778,
+        "mrr": 0.9375,
+        "hits": 56,
+        "micro_recall_at_3": 0.777778,
+        "complete_cases": 9,
+        "supported_labels": 71,
+        "supported_precision": 0.788732,
+        "exact_cases": 9,
+        "exact_set_rate": 0.375
+      },
+      "enhanced": {
+        "top1": 1.0,
+        "any_at_3": 1.0,
+        "all_at_3": 0.875,
+        "recall_at_3": 0.958333,
+        "mrr": 1.0,
+        "hits": 69,
+        "micro_recall_at_3": 0.958333,
+        "complete_cases": 21,
+        "supported_labels": 70,
+        "supported_precision": 0.985714,
+        "exact_cases": 21,
+        "exact_set_rate": 0.875
+      },
+      "prepare_ms": {
+        "total": 2819.915,
+        "median": 113.511,
+        "p95": 145.9183
+      },
+      "detect_ms": {
+        "total": 84.703,
+        "median": 2.7049,
+        "p95": 7.2878
+      },
+      "baseline_ms": {
+        "total": 9.595,
+        "median": 0.3272,
+        "p95": 0.6489
+      },
+      "enhanced_ms": {
+        "total": 3927.36,
+        "median": 154.6749,
+        "p95": 214.4838
+      },
+      "diagnosis_ms": {
+        "total": 4012.062,
+        "median": 159.3601,
+        "p95": 217.2261
+      },
+      "wall_ms": {
+        "total": 6841.573,
+        "median": 277.2994,
+        "p95": 350.8113
+      },
+      "cpu_ms": {
+        "total": 6109.375,
+        "median": 250.0,
+        "p95": 312.5
+      }
+    }
+  },
+  "incidents": {
+    "runs": 120,
+    "incidents": 120,
+    "controls": 0,
+    "labels": 208,
+    "tp": 120,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "accuracy": 1.0,
+    "detection_rate": 1.0,
+    "fpr": null,
+    "precision": 1.0,
+    "replays": 360,
+    "models_rebuilt": 1443,
+    "baseline": {
+      "top1": 0.816667,
+      "any_at_3": 1.0,
+      "all_at_3": 0.816667,
+      "recall_at_3": 0.926389,
+      "mrr": 0.908333,
+      "hits": 185,
+      "micro_recall_at_3": 0.889423,
+      "complete_cases": 98,
+      "supported_labels": 302,
+      "supported_precision": 0.612583,
+      "exact_cases": 28,
+      "exact_set_rate": 0.233333
+    },
+    "enhanced": {
+      "top1": 1.0,
+      "any_at_3": 1.0,
+      "all_at_3": 0.941667,
+      "recall_at_3": 0.975,
+      "mrr": 1.0,
+      "hits": 201,
+      "micro_recall_at_3": 0.966346,
+      "complete_cases": 113,
+      "supported_labels": 226,
+      "supported_precision": 0.889381,
+      "exact_cases": 93,
+      "exact_set_rate": 0.775
+    },
+    "prepare_ms": {
+      "total": 13905.773,
+      "median": 112.588,
+      "p95": 150.7922
+    },
+    "detect_ms": {
+      "total": 358.639,
+      "median": 2.5917,
+      "p95": 4.9415
+    },
+    "baseline_ms": {
+      "total": 40.911,
+      "median": 0.3002,
+      "p95": 0.5767
+    },
+    "enhanced_ms": {
+      "total": 18995.894,
+      "median": 152.2812,
+      "p95": 204.3852
+    },
+    "diagnosis_ms": {
+      "total": 19354.533,
+      "median": 155.1806,
+      "p95": 206.5706
+    },
+    "wall_ms": {
+      "total": 33301.218,
+      "median": 269.2757,
+      "p95": 340.3242
+    },
+    "cpu_ms": {
+      "total": 29906.25,
+      "median": 250.0,
+      "p95": 312.5
+    }
+  }
+}

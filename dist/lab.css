@@ -1,0 +1,89 @@
+.rrlab {
+  --accent-lab:#6945df; --edge-lab:#e1e4eb; --quiet-lab:#61697f;
+  font:400 .875rem/1.48 "Segoe UI",system-ui,sans-serif;
+  color:#171c2e; font-variant-numeric:tabular-nums;
+  container-type:inline-size;
+}
+.rrlab *{box-sizing:border-box}
+.rrlab [hidden]{display:none!important}
+.rrlab h3,.rrlab h4,.rrlab p{margin:0;line-height:1.5;letter-spacing:normal}
+.rrlab h3{font-size:1rem;font-weight:650}
+.rrlab h4{font-size:.75rem;text-transform:uppercase;letter-spacing:.055em;color:var(--quiet-lab);margin:15px 10px 5px}
+.rrlab button,.rrlab input,.rrlab select{font:inherit;color:inherit;min-width:0;letter-spacing:normal}
+.rrlab button,.rrlab select,.rrlab input[type=search]{border:1px solid #dce0eb;box-shadow:0 1px 2px #17245106;background:white;border-radius:8px;padding:7px 12px;cursor:pointer;min-height:35px}
+.rrlab button{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-weight:550;line-height:1.4}
+.rrlab button:hover,.rrlab button[aria-pressed=true]{background:#f3efff;border-color:#c9bcf9;color:#5834c5}
+.rrlab button:disabled{opacity:.5;cursor:default}
+.rrlab :focus-visible{outline:3px solid #926ff6;outline-offset:2px}
+.rrlab .lab-bar,.rrlab .lab-heading{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.rrlab .lab-bar{margin:0 0 18px}
+.rrlab .lab-bar strong{margin-right:4px}
+.rrlab .lab-csv{margin-left:auto}
+.rrlab .lab-grid{display:grid;grid-template-columns:minmax(262px,29%) minmax(0,1fr);gap:18px;align-items:start}
+.rrlab section{border:1px solid var(--edge-lab);border-radius:13px;background:white;min-width:0;box-shadow:0 2px 4px #22244c03;overflow:hidden;padding:0;margin:0}
+.rrlab .lab-pad{padding:18px 20px}
+.rrlab .lab-heading{justify-content:space-between}
+.rrlab .lab-heading>span{font-size:.8125rem;color:var(--quiet-lab)}
+.rrlab .lab-count{background:#f3efff;color:#5a39c4!important;padding:3px 9px;border-radius:20px}
+.rrlab .lab-source{position:sticky;top:12px}
+.rrlab input[type=search]{width:100%;margin-top:12px;cursor:text}
+.rrlab .lab-list{max-height:clamp(280px,calc(100vh - 340px),670px);overflow:auto;padding:0 10px 14px;border-top:1px solid #eff0f6;overscroll-behavior:contain;scrollbar-width:thin}
+.rrlab .lab-list label,.rrlab .lab-fixes label{cursor:pointer;display:flex;align-items:flex-start;gap:10px;padding:9px 10px;border-radius:8px;margin:2px 0}
+.rrlab .lab-list label:hover,.rrlab .lab-fixes label:hover{background:#f7f7fb}
+.rrlab label:has(input:checked){background:#f4f1ff;color:#5434b5}
+.rrlab input[type=checkbox]{accent-color:var(--accent-lab);flex:0 0 auto;width:16px;height:16px;cursor:pointer;margin:3px 0 0}
+.rrlab .lab-foot,.rrlab .lab-note,.rrlab .lab-hint,.rrlab .lab-list p,.rrlab .lab-fixes p{font-size:.8125rem;color:var(--quiet-lab)}
+.rrlab .lab-foot{border-top:1px solid #eff0f6;padding:13px 20px}
+.rrlab .lab-note{margin-top:14px}
+.rrlab .lab-results{display:grid;gap:16px;min-width:0}
+.rrlab .lab-results select{max-width:100%;appearance:none;background:white url("data:image/svg+xml,%3Csvg width='16' height='16' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%2361697f' stroke-width='1.7'/%3E%3C/svg%3E") no-repeat right 10px center;padding-right:34px}
+.rrlab .lab-hero{display:flex;flex-wrap:wrap;padding:0 20px;gap:13px}
+.rrlab .lab-hero div{flex:1 1 116px;display:grid;gap:1px}
+.rrlab .lab-hero span{color:#59617a;font-weight:500}
+.rrlab .lab-hero i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px}
+.rrlab .lab-hero strong{font-size:clamp(1rem,2.4cqw,1.6rem);letter-spacing:-.04em;line-height:1.4}
+.rrlab .lab-hero small{color:var(--quiet-lab);font-size:.8125rem}
+.rrlab .lab-plot{margin:13px 10px 3px}
+.rrlab .lab-plot svg{display:block;height:auto;width:100%;min-height:90px;overflow:visible}
+.rrlab .lab-plot rect{cursor:crosshair}
+.rrlab .lab-plot text{fill:#5c6680;font:14px "Segoe UI",system-ui,sans-serif}
+.rrlab .lab-cursor{padding:0 20px 15px}
+.rrlab input[type=range]{width:87%;margin:0 4% 10px 9%;height:7px;accent-color:var(--accent-lab);cursor:pointer}
+.rrlab .lab-read{display:flex;gap:7px 15px;flex-wrap:wrap;font-size:.8125rem}
+.rrlab .lab-read span:first-of-type{color:var(--quiet-lab)!important}
+.rrlab .lab-hint{margin:7px 0 12px}
+.rrlab .lab-fixes label{border:1px solid #ecedf4;margin:7px 0 0;padding:10px 12px}
+.rrlab .lab-fixes label:has(input:checked){color:#125f54;background:#f1faf7;border-color:#c8eadd}
+.rrlab .lab-fixes input{accent-color:#108272}
+.rrlab .lab-fixes strong{margin-right:10px;font-size:.875rem;font-weight:600}
+.rrlab .lab-fixes code{font:400 .75rem/1.4 Consolas,monospace;color:#626a7d;background:transparent;padding:0;overflow-wrap:anywhere}
+.rrlab .lab-fixes small{display:block;font-size:.8125rem;color:#545c6f;margin-top:3px}
+.rrlab .lab-scroll{overflow:auto}
+.rrlab table{width:100%;border-collapse:collapse;font:inherit;text-align:right;white-space:nowrap}
+.rrlab th,.rrlab td{text-align:right;padding:10px 18px;font:inherit;border:0;border-top:1px solid #ecedf4}
+.rrlab th:first-child{text-align:left}
+.rrlab thead th{background:#f8f9fc;color:#575f74;font-weight:550;text-transform:none;letter-spacing:normal}
+.rrlab tbody tr:hover{background:#fafaff}
+.rrlab .lab-changed{font-weight:600;color:#5d36c8}
+@container (max-width:840px){
+ .rrlab .lab-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+ .rrlab .lab-source{position:static}
+ .rrlab .lab-list{max-height:215px;display:grid;grid-template-columns:repeat(auto-fit,minmax(224px,1fr))}
+ .rrlab .lab-foot{padding:9px 14px}
+ .rrlab .lab-pad{padding:14px}
+ .rrlab .lab-bar strong{flex-basis:100%}
+ .rrlab .lab-heading{gap:7px}
+ .rrlab .lab-hero{padding:0 14px}
+ .rrlab th,.rrlab td{padding:9px 10px}
+}
+@container (max-width:510px){
+ .rrlab .lab-plot text{font-size:21px}
+ .rrlab .lab-plot text:nth-of-type(2),.rrlab .lab-plot text:nth-of-type(4){display:none}
+ .rrlab .lab-plot{margin:14px 14px 0 18px}
+ .rrlab .lab-bar{gap:7px}
+ .rrlab button{padding:7px 9px;font-size:.8125rem}
+ .rrlab .lab-hero div{flex:1 1 88px}
+ .rrlab .lab-cursor{padding:0 12px 15px}
+ .rrlab .lab-hero strong{overflow-wrap:anywhere}
+ .rrlab .lab-hint,.rrlab .lab-hero small{font-size:.75rem}
+}

@@ -1,0 +1,7 @@
+.offline/
+__pycache__/
+*.pyc
+*.sqlite
+dist/cases/
+dist/lab.json
+dist/data.json
